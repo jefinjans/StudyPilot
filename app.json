@@ -3,6 +3,7 @@
     "name": "StudyPilot",
     "slug": "studypilot",
     "scheme": "studypilot",
+    "icon": "./assets/studypilot-icon.png",
     "version": "0.5.0",
     "orientation": "default",
     "userInterfaceStyle": "automatic",
