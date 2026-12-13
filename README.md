@@ -2,6 +2,20 @@
 
 StudyPilot is an offline, Android-first planner for organizing coursework, fitting study around deadlines, and tracking focused time. It uses Expo SDK 58, React Native, TypeScript, Expo Router, Expo SQLite, and React Native SVG. All study records are stored on the device.
 
+## Install on Android
+
+[Download StudyPilot v0.5.0 for Android (ARM64 APK)](https://github.com/jefinjans/StudyPilot/releases/download/v0.5.0-preview/StudyPilot-0.5.0-arm64.apk)
+
+Open the signed APK on your phone to install StudyPilot. The standalone app runs offline and stores study data on the device.
+
+## Screenshots
+
+Captured from the running Expo Web preview with sample data.
+
+| Today | Planner | Progress |
+| --- | --- | --- |
+| <img src="docs/screenshots/today.png" width="240" alt="Today dashboard with scheduled blocks and focus totals"> | <img src="docs/screenshots/plan.png" width="240" alt="Planner with study availability and scheduled work"> | <img src="docs/screenshots/progress.png" width="240" alt="Progress dashboard with focus time and a study chart in dark mode"> |
+
 ## What you can do
 
 | Tab | Features |
@@ -89,4 +103,4 @@ The automated tests run the production repositories against SQLite and cover mig
 
 ## Phase 6
 
-Planned release work includes end-to-end Android verification, screenshots captured from the running app, and a standalone demo APK. Future improvements include reminders, backup and restore, and calendar export.
+Planned release work includes end-to-end Android verification. Future improvements include reminders, backup and restore, and calendar export.
