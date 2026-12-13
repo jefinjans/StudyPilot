@@ -1,7 +1,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link, useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { Action, Card, DataStatus, Muted, Notice, Row, Title } from '@/components/Controls';
 import { Screen, ScreenHeading } from '@/components/Screen';
@@ -51,9 +51,11 @@ export default function TodayScreen() {
     <Screen>
       <View style={styles.toolbar}>
         <View style={styles.brand}>
-          <View style={[styles.brandIcon, { backgroundColor: colors.tint }]}>
-            <Ionicons name="compass-outline" size={22} color={colors.accent} />
-          </View>
+          <Image
+            accessible={false}
+            source={require('../../../assets/studypilot-icon.png')}
+            style={styles.brandIcon}
+          />
           <Text style={[styles.brandName, { color: colors.ink }]}>StudyPilot</Text>
         </View>
         <Link href="/settings" asChild>
@@ -125,7 +127,7 @@ export default function TodayScreen() {
 const styles = StyleSheet.create({
   toolbar: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: spacing.md },
   brand: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  brandIcon: { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: radius.control },
+  brandIcon: { width: 42, height: 42, borderRadius: radius.control },
   brandName: { flexShrink: 1, fontSize: 17, fontWeight: '800' },
   button: { width: 48, height: 48, borderWidth: 1, alignItems: 'center', justifyContent: 'center', borderRadius: radius.control },
   hero: { gap: spacing.sm, borderRadius: radius.card, padding: spacing.lg },
