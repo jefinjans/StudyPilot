@@ -8,7 +8,9 @@ StudyPilot is an offline, Android-first planner for organizing coursework, fitti
 
 [Download StudyPilot v0.5.0 for Android (ARM64 APK)](https://github.com/jefinjans/StudyPilot/releases/download/v0.5.0-preview/StudyPilot-0.5.0-arm64.apk)
 
-Open the signed APK on your phone to install StudyPilot. The standalone app runs offline and stores study data on the device. The v0.5.0 preview uses the original launcher icon.
+Open the signed APK on your phone to install StudyPilot. The standalone app runs offline and stores study data on the device. The v0.5.0 preview uses the original launcher icon. The new StudyPilot artwork and launcher configuration are included in the current source on `main`, but they have not been rebuilt into an installable update with the original signing key.
+
+Use the [named original project ZIP](https://github.com/jefinjans/StudyPilot/releases/download/v0.5.0-preview/StudyPilot-v0.5.0.zip) for the exact tested preview source. Do not replace the installed app using a differently signed build or uninstall it merely to change the icon; existing study data may be lost.
 
 ## Screenshots
 
